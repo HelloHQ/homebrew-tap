@@ -1,15 +1,15 @@
 cask "hellohq" do
-  version "0.4.2"
-  sha256 "90cea1d298d144f9c0d5c2c8719d40ef0fd079e43d014cf44b1707a4ff680e7b"
+  version "0.5.0"
+  sha256 "c5973f44f771cf01e723c166dda6f9f446a98d8945275c7bbc3558066173c202"
 
-  url "https://releases.hellohq.com/releases/HelloHQ-0.4.2.dmg"
+  url "https://releases.hellohq.com/releases/HelloHQ-0.5.0.dmg"
   name "HelloHQ"
   desc "Grow and protect your wealth — local-first, plugin-extensible"
-  homepage "https://hellohq.com"
+  homepage "https://hellohq.com/"
 
-  # Homebrew is the update manager for cask installs; suppress in-app Sparkle.
-  auto_updates false
-
+  # The app updates itself with Sparkle, so `brew upgrade` leaves it alone
+  # unless run with --greedy.
+  auto_updates true
   depends_on macos: :sonoma
 
   app "HelloHQ.app"
