@@ -1,8 +1,8 @@
 cask "hellohq" do
-  version "0.6.7"
-  sha256 "a1732e837800d73c3ef47ec82aa62723cff9f97e545b96a52c06bb84f9a8f9e6"
+  version "0.6.8"
+  sha256 "ea9c5b5a7e515987ccf910b21f20fc1582cb83555a7a2f00c502e84f6dac707e"
 
-  url "https://releases.hellohq.com/releases/HelloHQ-0.6.7.dmg"
+  url "https://releases.hellohq.com/releases/HelloHQ-0.6.8.dmg"
   name "HelloHQ"
   desc "Grow and protect your wealth — local-first, plugin-extensible"
   homepage "https://hellohq.com/"
